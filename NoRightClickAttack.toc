@@ -1,0 +1,21 @@
+## Interface: 16001
+## Title: No Right-Click Attack
+## Notes: Right-click on attackable units only turns the camera, so it never targets or auto-attacks them. /nrca for the options.
+## Author: Florenzi (Forever port); original MouselookStop WeakAura authors
+## Version: 1.0.0
+## SavedVariables: NoRightClickAttackDB
+
+# NoRightClickAttack targets World of Warcraft: Forever only, whose toc
+# is 16001. Check the live value in game with
+#   /run print((select(4, GetBuildInfo())))
+# before changing the line above, and change FOREVER_INTERFACE in
+# NoRightClickAttack.lua with it.
+#
+# A port of the Midnight addon RightClickBlocker, which began as the
+# "MouselookStop - Disable Right Click Targeting" WeakAura (wago.io/pXEazW1cq).
+# The credit above stays with the original authors.
+#
+# The settings are account-wide on purpose: the Forever client writes a
+# per-character SavedVariables file but never loads it back.
+
+NoRightClickAttack.lua
