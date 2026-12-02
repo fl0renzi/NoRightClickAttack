@@ -6,8 +6,7 @@
 ## Category: Combat
 ## IconTexture: Interface\Icons\Ability_Warrior_Disarm
 ## SavedVariables: NoRightClickAttackDB
-# Uncomment and set once created on https://authors.curseforge.com/
-# ## X-Curse-Project-ID: 0000000
+## X-Curse-Project-ID: 1847611
 
 # Originally inspired by the "MouselookStop - Disable Right Click Targeting"
 # WeakAura (wago.io/pXEazW1cq) and RightClickBlocker.

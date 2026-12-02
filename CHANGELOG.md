@@ -1,5 +1,9 @@
 # NoRightClickAttack
 
+## 1.0.1
+
+- Add CurseForge project metadata (`X-Curse-Project-ID`), in-game addon icon (`IconTexture`), MIT `LICENSE`, and automated CurseForge publishing.
+
 ## 1.0.0
 
 - Block right-click targeting and auto-attacking on living attackable units (`[@mouseover,exists,harm,nodead]`) by redirecting right-click to camera mouselook while leaving friendly NPCs, players, corpses/looting, UI frames, and empty ground untouched.
