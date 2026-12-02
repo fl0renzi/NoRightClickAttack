@@ -1,5 +1,9 @@
 # NoRightClickAttack
 
+## 1.0.2
+
+- Target World of Warcraft: Forever (`16001` / `1.60.1`) only.
+
 ## 1.0.1
 
 - Add CurseForge project metadata (`X-Curse-Project-ID`), in-game addon icon (`IconTexture`), MIT `LICENSE`, and automated CurseForge publishing.

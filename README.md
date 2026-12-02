@@ -25,7 +25,7 @@ Use `/nrca` or `/norightclickattack`:
 
 ## Installation
 
-Download the latest zip from [Releases](https://github.com/fl0renzi/NoRightClickAttack/releases) and extract the `NoRightClickAttack` folder into your WoW `Interface/AddOns/` directory (supports WoW Forever `16001`, Retail, and Classic).
+Download the latest zip from [Releases](https://github.com/fl0renzi/NoRightClickAttack/releases) and extract the `NoRightClickAttack` folder into your `World of Warcraft\_forever_\Interface\AddOns\` directory (targets World of Warcraft: Forever, interface `16001`).
 
 ## Credits
 

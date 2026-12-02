@@ -1,4 +1,4 @@
-## Interface: 16001, 120000, 120100, 120105, 11508, 11509
+## Interface: 16001
 ## Title: No Right-Click Attack
 ## Notes: Blocks right-click attacking on enemies so you never pull or attack the wrong target, while keeping camera turning, NPCs, and looting untouched.
 ## Author: Florenzi
