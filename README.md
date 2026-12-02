@@ -1,59 +1,32 @@
 # No Right-Click Attack
 
-Right-click over an attackable unit turns the camera instead of targeting and
-auto-attacking that unit. Friendly players, NPCs, corpses and empty ground keep
-the game's own right-click, so looting, unit menus and NPC interaction all work
-normally.
+World of Warcraft addon that blocks accidental right-click attacks and wrong-target pulls. Right-clicking over an attackable enemy turns the camera instead of targeting or starting auto-attack, while friendly NPCs, vendors, quest givers, friendly players, corpses/looting, UI frames, and empty ground all keep WoW's native right-click behavior.
 
-- **Enemies only by default** (`[@mouseover,exists,harm,nodead]`): right-click
-  never targets or attacks a hostile or neutral mob, in or out of combat.
-  Vendors, quest givers, friendly players and corpses always behave normally.
-- `/nrca combat on` also blocks friendly units while in combat.
-- `/nrca all` blocks every living unit at all times; NPCs then need the interact
-  key.
+## Features
 
-A port of the Midnight addon **RightClickBlocker**, which began as the
-**MouselookStop - Disable Right Click Targeting** WeakAura
-([wago.io/pXEazW1cq](https://wago.io/pXEazW1cq)). The credit stays with the
-original authors.
+- **Blocks right-click attack on enemies by default (`[@mouseover,exists,harm,nodead]`):** Never accidentally target or auto-attack the wrong hostile or neutral mob when turning the camera — including while holding `Shift`, `Ctrl`, or `Alt` for combat keybinds.
+- **Nothing else changed:** Friendly NPCs, vendors, quest givers, friendly players, corpses/looting, bags, action bars, unit frames, and empty ground (including Left+Right-Click movement) all work natively.
+- **No stuck mouselook:** Watches `IsMouseButtonDown("RightButton")` and `GLOBAL_MOUSE_UP` while mouselook is active so releasing right-click always exits mouselook cleanly even if `@mouseover` clears mid-drag.
+- **Combat-safe settings:** Changes made during combat are queued and applied automatically when combat ends.
 
-## Install
+## Slash Commands
 
-Copy this whole folder into:
-
-```
-World of Warcraft\_forever_\Interface\AddOns\NoRightClickAttack
-```
-
-The folder name must match the `.toc` file name. Targets World of Warcraft:
-Forever, interface `16001`.
-
-## Commands
+Use `/nrca` or `/norightclickattack`:
 
 | Command | What it does |
 |---|---|
-| `/nrca` | show the current setting |
-| `/nrca on` / `/nrca off` | turn the blocker on or off |
-| `/nrca toggle` | flip it |
-| `/nrca enemies` | only block attackable units (default: no right-click attack) |
-| `/nrca combat on` / `/nrca combat off` | also block friendly units while in combat |
-| `/nrca all` | block every living unit at all times |
-| `/nrca help` | the command list |
+| `/nrca` | Show the current setting |
+| `/nrca on` / `/nrca off` | Turn the blocker on or off |
+| `/nrca toggle` | Flip enabled state |
+| `/nrca enemies` | Block attackable units only *(default)* |
+| `/nrca combat on` / `/nrca combat off` | Also block friendly units while in combat (prevents target swaps mid-fight while keeping NPCs working out of combat) |
+| `/nrca all` | Block every living unit at all times (corpses stay lootable) |
+| `/nrca help` | Show the command list |
 
-`/norightclickattack` works as the long form.
+## Installation
 
-Changes made during combat take effect when combat ends, because a secure
-binding cannot be moved mid-fight.
+Download the latest zip from [Releases](https://github.com/fl0renzi/NoRightClickAttack/releases) and extract the `NoRightClickAttack` folder into your WoW `Interface/AddOns/` directory (supports WoW Forever `16001`, Retail, and Classic).
 
-## Behaviour notes
+## Credits
 
-- Only attackable living units (`harm,nodead`) are intercepted by default:
-  right-clicking a hostile or neutral mob turns the camera instead of targeting
-  it and starting auto-attack.
-- Friendly players, vendors, quest givers and corpses are left to the game in
-  and out of combat, so menus, NPC windows and looting work normally.
-- Left-click targeting and your action buttons are untouched.
-- Mouselook is started on the press and stopped on the release, exactly like
-  holding the right button on empty ground.
-- The addon does not touch the world frame or any Blizzard frame; it only owns
-  an override binding for `BUTTON2` while a matching unit is under the cursor.
+Built on the secure state-driver mouselook technique popularized by the **MouselookStop - Disable Right Click Targeting** WeakAura ([wago.io/pXEazW1cq](https://wago.io/pXEazW1cq)) and consolidated from **RightClickBlocker**.
