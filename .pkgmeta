@@ -7,4 +7,5 @@ manual-changelog:
 ignore:
   - README.md
   - CHANGELOG.md
+  - assets
   - dist

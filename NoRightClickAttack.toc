@@ -2,8 +2,12 @@
 ## Title: No Right-Click Attack
 ## Notes: Blocks right-click attacking on enemies so you never pull or attack the wrong target, while keeping camera turning, NPCs, and looting untouched.
 ## Author: Florenzi
-## Version: 1.0.0
+## Version: @project-version@
+## Category: Combat
+## IconTexture: Interface\Icons\Ability_Warrior_Disarm
 ## SavedVariables: NoRightClickAttackDB
+# Uncomment and set once created on https://authors.curseforge.com/
+# ## X-Curse-Project-ID: 0000000
 
 # Originally inspired by the "MouselookStop - Disable Right Click Targeting"
 # WeakAura (wago.io/pXEazW1cq) and RightClickBlocker.
